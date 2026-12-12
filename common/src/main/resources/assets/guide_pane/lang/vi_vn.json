@@ -1,0 +1,20 @@
+{
+  "guide_pane.guides": "Hướng dẫn",
+  "guide_pane.bookmarks": "Dấu trang",
+  "guide_pane.save": "Đánh dấu",
+  "guide_pane.remove": "Bỏ dấu trang",
+  "guide_pane.write_error": "Không thể cập nhật dấu trang.",
+  "guide_pane.controls": "Điều khiển",
+  "guide_pane.camera": "Máy ảnh",
+  "guide_pane.chat": "Trò chuyện",
+  "guide_pane.defaults": "Phím mặc định trong Minecraft Java Edition",
+  "guide_pane.jump": "Nhảy",
+  "guide_pane.inventory": "Mở túi đồ",
+  "guide_pane.drop": "Thả vật phẩm đang chọn",
+  "guide_pane.hud": "Ẩn hoặc hiện giao diện",
+  "guide_pane.shot": "Chụp màn hình",
+  "guide_pane.perspective": "Đổi góc nhìn",
+  "guide_pane.open_chat": "Mở khung trò chuyện",
+  "guide_pane.command": "Nhập lệnh",
+  "guide_pane.send": "Gửi tin nhắn"
+}

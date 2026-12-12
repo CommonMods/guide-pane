@@ -1,0 +1,20 @@
+{
+  "guide_pane.guides": "Guias",
+  "guide_pane.bookmarks": "Favoritos",
+  "guide_pane.save": "Adicionar aos favoritos",
+  "guide_pane.remove": "Remover dos favoritos",
+  "guide_pane.write_error": "Não foi possível atualizar os favoritos.",
+  "guide_pane.controls": "Controles",
+  "guide_pane.camera": "Câmera",
+  "guide_pane.chat": "Chat",
+  "guide_pane.defaults": "Teclas padrão do Minecraft Java Edition",
+  "guide_pane.jump": "Pular",
+  "guide_pane.inventory": "Abrir o inventário",
+  "guide_pane.drop": "Soltar o item selecionado",
+  "guide_pane.hud": "Mostrar ou ocultar a interface",
+  "guide_pane.shot": "Capturar a tela",
+  "guide_pane.perspective": "Mudar a perspectiva",
+  "guide_pane.open_chat": "Abrir o chat",
+  "guide_pane.command": "Iniciar um comando",
+  "guide_pane.send": "Enviar mensagem"
+}

@@ -1,0 +1,20 @@
+{
+  "guide_pane.guides": "가이드",
+  "guide_pane.bookmarks": "북마크",
+  "guide_pane.save": "북마크 추가",
+  "guide_pane.remove": "북마크 삭제",
+  "guide_pane.write_error": "북마크를 변경할 수 없습니다.",
+  "guide_pane.controls": "조작",
+  "guide_pane.camera": "카메라",
+  "guide_pane.chat": "채팅",
+  "guide_pane.defaults": "Minecraft Java Edition 기본 키 설정",
+  "guide_pane.jump": "점프",
+  "guide_pane.inventory": "보관함 열기",
+  "guide_pane.drop": "선택한 아이템 버리기",
+  "guide_pane.hud": "화면 표시 켜기 또는 끄기",
+  "guide_pane.shot": "스크린샷 찍기",
+  "guide_pane.perspective": "시점 전환",
+  "guide_pane.open_chat": "채팅 열기",
+  "guide_pane.command": "명령어 입력",
+  "guide_pane.send": "메시지 보내기"
+}

@@ -1,0 +1,20 @@
+{
+  "guide_pane.guides": "指南",
+  "guide_pane.bookmarks": "书签",
+  "guide_pane.save": "添加书签",
+  "guide_pane.remove": "移除书签",
+  "guide_pane.write_error": "无法更新书签。",
+  "guide_pane.controls": "操作",
+  "guide_pane.camera": "视角",
+  "guide_pane.chat": "聊天",
+  "guide_pane.defaults": "Minecraft Java 版默认按键",
+  "guide_pane.jump": "跳跃",
+  "guide_pane.inventory": "打开物品栏",
+  "guide_pane.drop": "丢弃所选物品",
+  "guide_pane.hud": "隐藏或显示界面",
+  "guide_pane.shot": "截图",
+  "guide_pane.perspective": "切换视角",
+  "guide_pane.open_chat": "打开聊天栏",
+  "guide_pane.command": "输入命令",
+  "guide_pane.send": "发送消息"
+}

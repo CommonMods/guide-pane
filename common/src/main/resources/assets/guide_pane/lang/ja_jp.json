@@ -1,0 +1,20 @@
+{
+  "guide_pane.guides": "ガイド",
+  "guide_pane.bookmarks": "ブックマーク",
+  "guide_pane.save": "追加",
+  "guide_pane.remove": "ブックマークを削除",
+  "guide_pane.write_error": "ブックマークを更新できませんでした。",
+  "guide_pane.controls": "基本操作",
+  "guide_pane.camera": "カメラ",
+  "guide_pane.chat": "チャット",
+  "guide_pane.defaults": "Minecraft Java Edition の初期キー設定",
+  "guide_pane.jump": "ジャンプ",
+  "guide_pane.inventory": "インベントリを開く",
+  "guide_pane.drop": "手に持ったアイテムを捨てる",
+  "guide_pane.hud": "画面表示のオン・オフ",
+  "guide_pane.shot": "スクリーンショットを撮る",
+  "guide_pane.perspective": "視点を切り替える",
+  "guide_pane.open_chat": "チャットを開く",
+  "guide_pane.command": "コマンドを入力する",
+  "guide_pane.send": "メッセージを送信する"
+}
