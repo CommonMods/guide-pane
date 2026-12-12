@@ -1,0 +1,60 @@
+plugins {
+    id 'java'
+}
+
+repositories { mavenCentral() }
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+}
+
+sourceSets {
+    main.java.srcDirs = ['common/src/main/java']
+    main.resources.srcDirs = ['common/src/main/resources']
+    test.java.srcDirs = ['common/src/test/java']
+}
+
+def os = System.getProperty('os.name').toLowerCase(Locale.ROOT)
+def arm = System.getProperty('os.arch') in ['aarch64', 'arm64']
+def fxPlatform = os.contains('win') ? 'win' : os.contains('mac') ? 'mac' : 'linux'
+if (arm) fxPlatform += '-aarch64'
+if (fxPlatform == 'win-aarch64') throw new GradleException('Run the reader with an x64 JDK on Windows.')
+
+configurations {
+    openjfx { transitive = false }
+    compileOnly.extendsFrom openjfx
+    testCompileOnly.extendsFrom openjfx
+    testRuntimeOnly.extendsFrom openjfx
+}
+
+dependencies {
+    ['base', 'graphics', 'controls', 'media', 'web'].each { part ->
+        openjfx "org.openjfx:javafx-${part}:21.0.13:${fxPlatform}"
+    }
+    implementation 'com.google.code.gson:gson:2.13.2'
+    testImplementation platform('org.junit:junit-bom:5.13.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+test { useJUnitPlatform() }
+
+['runReader', 'verifyReader'].each { taskName ->
+    tasks.register(taskName, JavaExec) {
+        group = taskName == 'runReader' ? 'application' : 'verification'
+        def verify = taskName == 'verifyReader'
+        mainClass = verify ? 'org.commonmods.guidepane.VerifyReader' : 'org.commonmods.guidepane.Reader'
+        javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(17) }
+        classpath = sourceSets.main.runtimeClasspath
+        def modules = configurations.openjfx
+        inputs.files modules
+        if (verify) classpath += sourceSets.test.output
+        doFirst {
+            jvmArgs '--module-path', modules.asPath, '--add-modules', 'javafx.web'
+        }
+    }
+}
+
+// Desktop engine experiment. There is no distributable loader artifact yet.
+jar.enabled = false

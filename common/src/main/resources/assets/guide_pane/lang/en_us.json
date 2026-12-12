@@ -1,0 +1,20 @@
+{
+  "guide_pane.guides": "Guides",
+  "guide_pane.bookmarks": "Bookmarks",
+  "guide_pane.save": "Bookmark",
+  "guide_pane.remove": "Remove bookmark",
+  "guide_pane.write_error": "Couldn’t update bookmarks.",
+  "guide_pane.controls": "Controls",
+  "guide_pane.camera": "Camera",
+  "guide_pane.chat": "Chat",
+  "guide_pane.defaults": "Default keys in Minecraft Java Edition",
+  "guide_pane.jump": "Jump",
+  "guide_pane.inventory": "Open your inventory",
+  "guide_pane.drop": "Drop the selected item",
+  "guide_pane.hud": "Hide or show the interface",
+  "guide_pane.shot": "Take a screenshot",
+  "guide_pane.perspective": "Switch perspective",
+  "guide_pane.open_chat": "Open chat",
+  "guide_pane.command": "Start a command",
+  "guide_pane.send": "Send a message"
+}

@@ -1,0 +1,20 @@
+{
+  "guide_pane.guides": "Руководства",
+  "guide_pane.bookmarks": "Закладки",
+  "guide_pane.save": "В закладки",
+  "guide_pane.remove": "Удалить закладку",
+  "guide_pane.write_error": "Не удалось обновить закладки.",
+  "guide_pane.controls": "Управление",
+  "guide_pane.camera": "Камера",
+  "guide_pane.chat": "Чат",
+  "guide_pane.defaults": "Клавиши по умолчанию в Minecraft Java Edition",
+  "guide_pane.jump": "Прыгнуть",
+  "guide_pane.inventory": "Открыть инвентарь",
+  "guide_pane.drop": "Выбросить выбранный предмет",
+  "guide_pane.hud": "Скрыть или показать интерфейс",
+  "guide_pane.shot": "Сделать снимок экрана",
+  "guide_pane.perspective": "Сменить вид",
+  "guide_pane.open_chat": "Открыть чат",
+  "guide_pane.command": "Ввести команду",
+  "guide_pane.send": "Отправить сообщение"
+}

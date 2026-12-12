@@ -1,0 +1,20 @@
+{
+  "guide_pane.guides": "Anleitungen",
+  "guide_pane.bookmarks": "Lesezeichen",
+  "guide_pane.save": "Lesezeichen setzen",
+  "guide_pane.remove": "Lesezeichen entfernen",
+  "guide_pane.write_error": "Lesezeichen konnten nicht aktualisiert werden.",
+  "guide_pane.controls": "Steuerung",
+  "guide_pane.camera": "Kamera",
+  "guide_pane.chat": "Chat",
+  "guide_pane.defaults": "Standardtasten in Minecraft Java Edition",
+  "guide_pane.jump": "Springen",
+  "guide_pane.inventory": "Inventar öffnen",
+  "guide_pane.drop": "Ausgewählten Gegenstand fallen lassen",
+  "guide_pane.hud": "Oberfläche ein- oder ausblenden",
+  "guide_pane.shot": "Screenshot aufnehmen",
+  "guide_pane.perspective": "Perspektive wechseln",
+  "guide_pane.open_chat": "Chat öffnen",
+  "guide_pane.command": "Befehl eingeben",
+  "guide_pane.send": "Nachricht senden"
+}
